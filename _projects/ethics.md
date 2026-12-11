@@ -11,4 +11,4 @@ permalink: /ethics.html
   style="border: none;">
 </iframe>
 
-<p><a href="{{ 'assets/ethics.pdf'| realtive_url }}">Open or download the PDF here!</a></p>
+<p><a href="{{ 'assets/ethics.pdf'| relative_url }}">Open or download the PDF here!</a></p>
