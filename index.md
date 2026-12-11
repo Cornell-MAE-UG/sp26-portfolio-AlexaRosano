@@ -21,5 +21,6 @@ Description here!
 
 <a href="ethics.md">Ethics Analysis of the Boeing 737 MAX Crashes</a>
 
+<a href="ethics.html">Ethics Analysis of the Boeing 737 MAX Crashes</a>
 
 [Download my Resume]({{ "assets/Resume.pdf" | relative_url }})
