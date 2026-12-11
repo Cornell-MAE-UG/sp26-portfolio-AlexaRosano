@@ -1,6 +1,7 @@
 ---
 layout: project
 title: "Ethics Analysis of the Boeing 737 MAX Crashes"
+permalink: /ethics.html
 ---
 
 # Ethics Analysis of the Boeing 737 MAX Crashes

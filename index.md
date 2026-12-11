@@ -19,7 +19,7 @@ Description here!
 
 <a href="HTP.html">MAE 3240 Heat Transfer</a>
 
-<a href="ethics.md">Ethics Analysis of the Boeing 737 MAX Crashes</a>
+<a href="ethics.md">Ethics Analysis of the Boeing 737 MAX crashes</a>
 
 <a href="ethics.html">Ethics Analysis of the Boeing 737 MAX Crashes</a>
 
