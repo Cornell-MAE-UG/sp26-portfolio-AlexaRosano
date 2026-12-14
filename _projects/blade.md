@@ -29,3 +29,5 @@ We then tested the blade in a wind tunnel at three different wind speeds: 1.8, 4
   <img src="{{ site.baseurl }}/assets/blade4.png" width="500" alt="Blade 4"><br>
   <em>Figure 4: Final power curves</em>
 </p>
+
+My contribution: For most of this project we spread the work evenly when it came to the report, presentation, and testing. I was in charge of creating our CAD model as well as making most of the decisions during the design process about the geometry of the blade. 
